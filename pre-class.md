@@ -22,3 +22,12 @@ This is the bridge between single-machine processing (**Module 1**'s pandas) and
 **Watch [Out of Core Computation Intro Video](https://youtu.be/RSE6P7yh71M)**
 
 📄 [View lesson 2.8 interactive page](https://su-ntu-ctp.github.io/5m-data-2.8-out-of-core-computation/)
+
+
+<img width="761" height="295" alt="image" src="https://github.com/user-attachments/assets/4572844a-9ce4-4510-ab02-36e6021e83f7" />
+
+
+<img width="753" height="236" alt="image" src="https://github.com/user-attachments/assets/e7a71c1b-8da4-4d53-9c36-0dd1b374867c" />
+
+<img width="761" height="296" alt="image" src="https://github.com/user-attachments/assets/ad79969a-e1ef-41e8-8c0e-dcbf04b0ff87" />
+
