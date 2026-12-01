@@ -31,3 +31,17 @@ This is the bridge between single-machine processing (**Module 1**'s pandas) and
 
 <img width="761" height="296" alt="image" src="https://github.com/user-attachments/assets/ad79969a-e1ef-41e8-8c0e-dcbf04b0ff87" />
 
+<img width="698" height="388" alt="image" src="https://github.com/user-attachments/assets/e5e9d421-ac54-4552-8d97-89cc3cf20bd2" />
+
+<img width="674" height="359" alt="image" src="https://github.com/user-attachments/assets/1301dcbd-19a4-44cb-8029-effbaa48ad9b" />
+
+<img width="667" height="332" alt="image" src="https://github.com/user-attachments/assets/c1af5f12-cc94-4112-ad35-e16ba39435dd" />
+
+<img width="642" height="359" alt="image" src="https://github.com/user-attachments/assets/286e4669-2a5e-4300-adea-747bfb74cafd" />
+
+<img width="656" height="350" alt="image" src="https://github.com/user-attachments/assets/8c96a17e-308f-4cd3-8ec2-9d99d3d51a9f" />
+
+
+
+
+
